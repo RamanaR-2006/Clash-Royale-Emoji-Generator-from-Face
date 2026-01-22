@@ -21,7 +21,7 @@ import time
 class EmotionEmojiMapper:
     """Maps detected emotions to Clash Royale emoji files"""
 
-    def __init__(self, emoji_folder="Clash-Royale-Emoji-Generator-from-Face\emojis"):
+    def __init__(self, emoji_folder="emojis"):
         self.emoji_folder = emoji_folder
         self.emotion_mapping = {
             'happy': 'happy.png',
